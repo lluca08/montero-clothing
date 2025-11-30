@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Magazin de Haine</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f8f8f8;
+    }
+    header {
+      background: black;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 24px;
+    }
+    nav {
+      background: #333;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-size: 18px;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1521334884684-d80222895322') center/cover;
+      height: 350px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 40px;
+      font-weight: bold;
+      text-shadow: 2px 2px 4px black;
+    }
+    .produse {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 30px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 15px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    .card h3 {
+      margin: 10px 0;
+      font-size: 20px;
+    }
+    .card p {
+      color: #555;
+    }
+    .card button {
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: black;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #222;
+      color: white;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>Magazin de Haine</header>
+
+  <nav>
+    <a href="#">Acasă</a>
+    <a href="#">Magazin</a>
+    <a href="#">Despre Noi</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <section class="hero">
+    Noua Colecție 2025
+  </section>
+
+  <section class="produse">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1520975916090-3105956dac38" alt="Produs 1">
+      <h3>Tricou minimalist</h3>
+      <p>99 RON</p>
+      <button>Cumpără</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1520974735194-2d27138eec06" alt="Produs 2">
+      <h3>Hanorac Urban</h3>
+      <p>149 RON</p>
+      <button>Cumpără</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f" alt="Produs 3">
+      <h3>Jachetă Casual</h3>
+      <p>229 RON</p>
+      <button>Cumpără</button>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Magazin de Haine — Toate drepturile rezervate
+  </footer>
+</body>
+</html>
